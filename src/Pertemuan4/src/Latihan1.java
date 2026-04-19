@@ -31,6 +31,6 @@ public class Latihan1 {
         System.out.printf("UTS: %.2f\n", UTS);
         System.out.printf("UAS: %.2f\n", UAS);
 
-        input.close(); // Praktik baik untuk menutup scanner
+        input.close();
     }
 }
