@@ -1,4 +1,4 @@
-package Pertemuan2.src;
+package Pertemuan2;
 import java.util.Scanner;
 
 public class Latihan1 {
